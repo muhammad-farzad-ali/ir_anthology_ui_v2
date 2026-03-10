@@ -1,0 +1,55 @@
+/* Custom styles - most styling done with Tailwind */
+
+/* Table cell clickable for filters */
+.clickable-cell {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.clickable-cell:hover {
+  background-color: #eff6ff;
+}
+
+/* Filter chip styles */
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.filter-chip-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background-color: #0369a1;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.filter-chip-remove:hover {
+  background-color: #0c4a6e;
+}
+
+/* Loading spinner */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
